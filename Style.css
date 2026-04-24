@@ -1,0 +1,362 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    background:#f5f7fb;
+    color:#222;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111827;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:#60a5fa;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(
+            135deg,
+            #2563eb,
+            #1e3a8a
+    );
+    color:white;
+    padding:30px;
+}
+
+.hero h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:white;
+    color:#2563eb;
+    padding:14px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#dbeafe;
+}
+
+/* ABOUT */
+.about{
+    padding:80px 0;
+    background:white;
+}
+
+.about h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.about-grid{
+    display:flex;
+    gap:50px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.about-grid div{
+    flex:1;
+}
+
+.about-grid img{
+    flex:1;
+    max-width:500px;
+    width:100%;
+    border-radius:15px;
+}
+
+.about p{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+/* SERVICES */
+.services{
+    padding:80px 0;
+    background:#eff6ff;
+    text-align:center;
+}
+
+.services h2{
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    width:300px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+/* FEATURES */
+.features{
+    padding:80px 0;
+    background:white;
+    text-align:center;
+}
+
+.features h2{
+    font-size:40px;
+    margin-bottom:35px;
+}
+
+.features ul{
+    list-style:none;
+}
+
+.features li{
+    font-size:22px;
+    padding:15px;
+}
+
+/* CONTACT */
+.contact{
+    padding:80px 0;
+    background:#1e293b;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+input,
+textarea{
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+}
+
+textarea{
+    height:150px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero h2{
+        font-size:38px;
+    }
+
+    .about-grid{
+        flex-direction:column;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes pulseGlow{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.05);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+@keyframes floatCard{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* Hero entrance animation */
+.hero-content{
+    animation:fadeUp 1.3s ease;
+}
+
+/* Button pulse */
+.btn{
+    animation:pulseGlow 3s infinite;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+/* Animated service cards */
+.card{
+    animation:fadeUp 1s ease;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 12px 25px rgba(0,0,0,.18);
+    animation:floatCard 2s infinite;
+}
+
+/* About image zoom hover */
+.about-grid img{
+    transition:0.5s;
+}
+
+.about-grid img:hover{
+    transform:scale(1.05) rotate(1deg);
+}
+
+/* Navigation underline effect */
+.nav-links a{
+    position:relative;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:3px;
+    background:#60a5fa;
+    transition:.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+/* Form animation */
+input,
+textarea,
+button{
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+    transform:scale(1.02);
+    outline:none;
+}
