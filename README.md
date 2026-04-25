@@ -18,4 +18,4 @@ Static multi-page website built using HTML and CSS.
 - HTML5
 - CSS3
 
-Author: Your Name
+Author: Timukudze Isaac Gore
